@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="DSA journey: 286 LeetCode problems solved · 74-day streak"><title>DSA journey: 286 LeetCode problems solved · 74-day streak</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="DSA journey: 286 LeetCode problems solved · 73-day streak"><title>DSA journey: 286 LeetCode problems solved · 73-day streak</title>
 <defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
 <style>
   .l{font:500 14px 'Segoe UI', 'SF Pro Display', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#94a3b8} .n{font:700 13px 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace;fill:#e2e8f0}
@@ -27,7 +27,7 @@
   <circle cx="7" cy="42" r="6" fill="#fbbf24"/><text x="22" y="47" class="k">Medium <tspan fill="#94a3b8">· 117</tspan></text>
   <circle cx="7" cy="70" r="6" fill="#f472b6"/><text x="22" y="75" class="k">Hard <tspan fill="#94a3b8">· 9</tspan></text>
   <text class="h" y="116">// STREAK &amp; RATING</text>
-  <text y="142" class="k" fill="#a3e635">🔥 74-Day Continuous</text>
+  <text y="142" class="k" fill="#a3e635">🔥 73-Day Continuous</text>
   <text y="166" class="k" fill="#22d3ee">⚔️ 1586 Rating (Top 27%)</text>
   <text y="210" class="st" style="font:700 13px 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, Menlo, monospace" fill="#8b5cf6">open the journey →</text>
 </g>
