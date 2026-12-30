@@ -90,7 +90,7 @@
   </g>
   <g transform="translate(960 36)">
     <rect width="200" height="32" rx="16" fill="#0b0d1a" fill-opacity=".7" stroke="#1e1b4b"/>
-    <text x="100" y="21" class="chip" text-anchor="middle">🔥 72d streak · Level 17</text>
+    <text x="100" y="21" class="chip" text-anchor="middle">🔥 71d streak · Level 17</text>
   </g>
   <text x="40" y="390" class="hudb">◉ TODAY'S SKY · FROZEN WORLD</text>
   <text x="40" y="408" class="hud">SECTOR · EUROPA ORBIT</text>
@@ -99,7 +99,7 @@
   <text x="600" y="200" class="name g1">YOGENDER</text>
   <text x="600" y="200" class="name g2">YOGENDER</text>
   <text x="600" y="200" class="name" fill="url(#name)" filter="url(#glow)">YOGENDER</text>
-  <text x="600" y="262" class="role" style="animation-delay:0.0s">AI / ML Engineer · High-Performance Systems</text><text x="600" y="262" class="role" style="animation-delay:3.2s">Full-Stack Builder · FastAPI · React · Cloud</text><text x="600" y="262" class="role" style="animation-delay:6.4s">Level 17 Algorithm Grandmaster · 286 Solved · 72d Streak 🔥</text><text x="600" y="262" class="role" style="animation-delay:9.6s">I ship products, not notebooks</text>
+  <text x="600" y="262" class="role" style="animation-delay:0.0s">AI / ML Engineer · High-Performance Systems</text><text x="600" y="262" class="role" style="animation-delay:3.2s">Full-Stack Builder · FastAPI · React · Cloud</text><text x="600" y="262" class="role" style="animation-delay:6.4s">Level 17 Algorithm Grandmaster · 286 Solved · 71d Streak 🔥</text><text x="600" y="262" class="role" style="animation-delay:9.6s">I ship products, not notebooks</text>
 </g>
 <rect x=".5" y=".5" width="1199" height="459" rx="26" fill="none" stroke="#1e1b4b"/>
 </svg>
