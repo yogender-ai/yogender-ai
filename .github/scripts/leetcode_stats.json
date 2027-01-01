@@ -1,15 +1,15 @@
 {
-  "active_days": 222,
+  "active_days": 221,
   "contests": 14,
   "easy": 160,
-  "global_ranking": 237401,
+  "global_ranking": 238175,
   "hard": 9,
   "level": 17,
   "medium": 117,
   "rank_title": "Algorithm Grandmaster",
   "rating": 1585.61,
-  "streak": 70,
-  "top_pct": 26.78,
+  "streak": 69,
+  "top_pct": 26.83,
   "total": 286,
-  "total_participants": 897632
+  "total_participants": 899091
 }
